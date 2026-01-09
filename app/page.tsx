@@ -174,7 +174,7 @@ export default function Kiosk() {
               background: "rgba(255,255,255,0.04)",
             }}
           >
-            {students.length === 0 && <div style={{ padding: 12, opacity: 0.8 }}>해당 그룹 학생이 없습니다.</div>}
+            {students.length === 0 && <div style={{ padding: 12, opacity: 0.8 }}>   </div>}
 
             {students.map((name) => (
               <button
@@ -212,7 +212,7 @@ export default function Kiosk() {
           </div>
 
           {selectedStudent && classes.length === 0 && (
-            <div style={{ padding: 12, opacity: 0.8 }}>No Class Today !.</div>
+            <div style={{ padding: 12, opacity: 0.8 }}>Loading !</div>
           )}
 
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
